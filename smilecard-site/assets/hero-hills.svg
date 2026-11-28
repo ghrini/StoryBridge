@@ -17,7 +17,6 @@
     </linearGradient>
   </defs>
   <rect width="1600" height="900" fill="url(#sky)"></rect>
-  <circle cx="1150" cy="560" r="170" fill="url(#sun)"></circle>
   <path d="M0 600 C220 560 520 545 780 575 C930 592 1020 640 1150 650 C1280 660 1380 610 1600 590 L1600 900 L0 900 Z" fill="#ad9fcb"></path>
   <rect x="0" y="600" width="1600" height="130" fill="url(#mist)"></rect>
   <path d="M0 700 C180 650 380 640 560 665 C720 688 860 700 980 725 C1080 745 1200 750 1320 730 C1440 712 1520 690 1600 685 L1600 900 L0 900 Z" fill="#bf9ec0"></path>

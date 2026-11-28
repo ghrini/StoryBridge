@@ -400,3 +400,10 @@ Each entry: what Claude suggested/generated · what the student wrote · what th
 - **Student wrote:** nothing in this entry. **Student changed:** nothing.
 - **Student can explain independently:** _(student to fill in)_
 - **Verification (real runs):** `vitest` 9 passed; `pytest` 212 passed; the app's own build still links to `/smilecard/`. On a local copy of the site: the home page menu opened `/storybridge/`, the page showed the hosted notice and the hills, and all 9 SmileCard links on it answered 200; no sideways scrolling at phone width.
+
+### 028 — 2026-11-28 — Bigger home-page cards, no sun in the hills
+- **Student request:** make the main cards bigger and remove the sun shape in the background.
+- **Claude did:** on the home page, raised the two hero cards' size cap from 460 px to 620 px and framed the drawing more tightly (`viewBox` 6 12 88 80), so the cards are about 1.6 times as wide on a laptop and about 1.14 times on narrower screens. Removed the sun circle from `hero-hills.svg` (both copies), so it is gone from every page header and the StoryBridge page; rebuilt `smilecard-site/storybridge/`.
+- **Student wrote:** nothing in this entry. **Student changed:** nothing.
+- **Student can explain independently:** _(student to fill in)_
+- **Verification (real runs):** in the built-in browser at 1440, 800 and 375 px wide: the sun is gone, the cards do not overlap the heading or the menu, and there is no sideways scrolling. At 1440 px each card is about 360 by 470 px. `pytest` 212 passed; `vitest` 9 passed.

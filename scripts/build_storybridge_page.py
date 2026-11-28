@@ -29,7 +29,7 @@ def main():
         "npx vite build --mode hosted --base /storybridge/ --outDir ../smilecard-site/storybridge --emptyOutDir",
         cwd=FRONTEND, env=env, shell=True, check=True,
     )
-    # The hills drawing carries a content credential, so it must be copied byte for byte.
+    # The hills drawing carries a content credential (see CREDITS.md), so the copy must match the source exactly.
     want = hashlib.sha256(HILLS.read_bytes()).hexdigest()
     copies = list(OUT.rglob("hero-hills*.svg"))
     if not copies or any(hashlib.sha256(p.read_bytes()).hexdigest() != want for p in copies):
