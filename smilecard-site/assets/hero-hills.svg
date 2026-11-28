@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns:c2pa="http://c2pa.org/manifest">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7fa8dc"></stop>
-      <stop offset="0.45" stop-color="#a9c3ea"></stop>
-      <stop offset="0.75" stop-color="#d6cdee"></stop>
+      <stop offset="0" stop-color="#2f78e0"></stop>
+      <stop offset="0.45" stop-color="#4f95ec"></stop>
+      <stop offset="0.75" stop-color="#9cc6f4"></stop>
     </linearGradient>
     <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="#f4f8ff"></stop>

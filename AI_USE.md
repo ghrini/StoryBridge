@@ -407,3 +407,10 @@ Each entry: what Claude suggested/generated · what the student wrote · what th
 - **Student wrote:** nothing in this entry. **Student changed:** nothing.
 - **Student can explain independently:** _(student to fill in)_
 - **Verification (real runs):** in the built-in browser at 1440, 800 and 375 px wide: the sun is gone, the cards do not overlap the heading or the menu, and there is no sideways scrolling. At 1440 px each card is about 360 by 470 px. `pytest` 212 passed; `vitest` 9 passed.
+
+### 029 — 2026-11-28 — Vivid blue sky in the headers
+- **Student request:** make the background more vivid blue, not dusky.
+- **Claude did:** changed the sky colours in `hero-hills.svg` (both copies) from pale blue to lavender (#7fa8dc, #a9c3ea, #d6cdee) to vivid blue (#2f78e0, #4f95ec, #9cc6f4), and the faint dark-purple layer over the top of the website headers to a faint deep blue; the darker band behind the numbers is unchanged. Bumped the drawing's cache tag to `?v=4`; rebuilt `smilecard-site/storybridge/`.
+- **Student wrote:** nothing in this entry. **Student changed:** nothing.
+- **Student can explain independently:** _(student to fill in)_
+- **Verification (real runs):** looked at the home page and the Card Gallery header in the built-in browser. White words now sit on a deeper blue: about 4.3:1 at the very top of the sky (worked out from the colours, before the extra blue layer), up from about 2.9:1. `pytest` 212 passed; `vitest` 9 passed.
