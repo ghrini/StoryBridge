@@ -112,8 +112,8 @@ class Component extends DCLogic {
   renderVals() {
     const h = React.createElement;
     // Next to the app on a volunteer's computer this site is at /smilecard/ and StoryBridge is one level up;
-    // on the live website the public StoryBridge page is at /storybridge/.
-    const STORYBRIDGE = location.pathname.startsWith('/smilecard/') ? '../' : '/storybridge/';
+    // on the live website it is the StoryBridge volunteer program page.
+    const STORYBRIDGE = location.pathname.startsWith('/smilecard/') ? '../' : 'StoryBridge.dc.html';
     const cur = this.props.current || '';
     const menus = [
       { id: 'home', label: 'Home', href: 'SmileCard%20Home%20v7.dc.html' },

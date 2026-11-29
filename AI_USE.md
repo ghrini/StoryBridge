@@ -414,3 +414,10 @@ Each entry: what Claude suggested/generated · what the student wrote · what th
 - **Student wrote:** nothing in this entry. **Student changed:** nothing.
 - **Student can explain independently:** _(student to fill in)_
 - **Verification (real runs):** looked at the home page and the Card Gallery header in the built-in browser. White words now sit on a deeper blue: about 4.3:1 at the very top of the sky (worked out from the colours, before the extra blue layer), up from about 2.9:1. `pytest` 212 passed; `vitest` 9 passed.
+
+### 030 - 2026-11-28 - StoryBridge page becomes the hand-made volunteer program
+- **Student request:** StoryBridge is now a guide, because the student would rather people make the book themselves. Add it to the website with the new volunteer sign-up form (parent permission built in, no senior consent, since the senior center handles that).
+- **Claude did:** rewrote the wording of `smilecard-site/StoryBridge.dc.html` for the volunteer program (sign up as a team, 3 or 4 visits, write and draw the book by hand, give it as a gift; a panel for volunteers with the sign-up button, and one for senior centers with an email button). Added a StoryBridge card to the Volunteer page. On the live website the StoryBridge menu item now opens that page instead of the hosted app page `/storybridge/` (entry 027; that build stays in the repository); next to the app on a volunteer's computer it still opens the app. Updated the menu test in `backend/tests/test_api.py`. The volunteer guide, the sign-up form, and the Instagram pictures were made outside this repository.
+- **Student wrote:** nothing in this entry. **Student changed:** nothing.
+- **Student can explain independently:** _student to fill in_
+- **Verification, real runs:** the StoryBridge and Volunteer pages were opened on a local server in the built-in browser; the menu and both new buttons point to the right places; `scripts/build_wix_site.py` still builds. **Not run:** pytest, which is not installed on this Mac.
