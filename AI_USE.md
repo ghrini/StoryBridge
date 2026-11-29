@@ -421,3 +421,10 @@ Each entry: what Claude suggested/generated · what the student wrote · what th
 - **Student wrote:** nothing in this entry. **Student changed:** nothing.
 - **Student can explain independently:** _student to fill in_
 - **Verification, real runs:** the StoryBridge and Volunteer pages were opened on a local server in the built-in browser; the menu and both new buttons point to the right places; `scripts/build_wix_site.py` still builds. **Not run:** pytest, which is not installed on this Mac.
+
+### 031 - 2026-11-28 - StoryBridge: 30-minute sessions, photos allowed, 13-hour cap
+- **Student decision:** StoryBridge is at least one 30-minute session with a senior, in person or online, and up to 3 or 4 if needed. Books can use drawings or photos, with a book template. Volunteers earn up to 13 hours per book.
+- **Claude did:** updated the wording on `smilecard-site/StoryBridge.dc.html` and the StoryBridge card on the Volunteer page to match. The volunteer guide, book template, sign-up form and Drive folders were changed outside this repository.
+- **Student wrote:** nothing in this entry. **Student changed:** nothing.
+- **Student can explain independently:** _student to fill in_
+- **Verification, real runs:** checked the changed pages in the built-in browser after they went live.
