@@ -428,3 +428,10 @@ Each entry: what Claude suggested/generated · what the student wrote · what th
 - **Student wrote:** nothing in this entry. **Student changed:** nothing.
 - **Student can explain independently:** _student to fill in_
 - **Verification, real runs:** checked the changed pages in the built-in browser after they went live.
+
+### 032 - 2026-11-28 - Volunteer hours for cards reopened
+- **Student decision:** reopen volunteer hours for cards.
+- **Claude did:** on the Volunteer page, changed the "Paused" label to "Open", added the weekly limit (up to 5 hours a week) and replaced the "unable to provide volunteer hours" note with how to ask for hours. The review and hour-counting tools for the Cards Lead were made in the SmileCard Drive, outside this repository.
+- **Student wrote:** nothing in this entry. **Student changed:** nothing.
+- **Student can explain independently:** _student to fill in_
+- **Verification, real runs:** checked the live Volunteer page in the built-in browser after the push.
